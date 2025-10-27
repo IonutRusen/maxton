@@ -1,0 +1,1686 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Maxton_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\_auth.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\_auth.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\css.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\css.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\footer.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\page_title.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\page_title.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\right_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\right_sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\sidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|D:\\Maxton_MVC\\views\\shared\\title_meta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\title_meta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\widgets\\static.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\widgets\\static.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\widgets\\data.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\widgets\\data.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\uielements\\cards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\uielements\\cards.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\tables\\data.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\tables\\data.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\tables\\basic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\tables\\basic.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\timeline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\timeline.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\pricing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\pricing.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\faq.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\e505.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\e505.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\e404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\e404.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\comingsoon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\comingsoon.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\pages\\blank.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\pages\\blank.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\maps\\vector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\maps\\vector.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\maps\\google.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\maps\\google.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\icons\\line.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\icons\\line.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\icons\\feather.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\icons\\feather.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\icons\\box.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\icons\\box.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\home\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\wizard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\wizard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\validations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\validations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\upload.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\select2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\select2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\repeater.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\repeater.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\pickers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\pickers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\layouts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\layouts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\input.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\input.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\elements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\elements.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\forms\\checkboxes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\forms\\checkboxes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\ordersdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\ordersdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\ecommerce\\customers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\ecommerce\\customers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\utilities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\utilities.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\typography.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\typography.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\tabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\tabs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\spinners.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\spinners.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\progressbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\progressbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\popovers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\popovers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\pagination.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\notifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\notifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\navbars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\navbars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\modals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\modals.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\media.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\carousels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\carousels.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\buttons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\buttons.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\badges.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\badges.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\avtars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\avtars.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\alerts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\alerts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\components\\accordions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\components\\accordions.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\charts\\chartjs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\charts\\chartjs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\charts\\apex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\charts\\apex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\coverreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\coverreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\coverregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\coverregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\coverlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\coverlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\coverforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\coverforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\boxedreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\boxedreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\boxedregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\boxedregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\basiclogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\basiclogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\boxedlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\boxedlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\boxedforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\boxedforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\basicreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\basicreset.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\basicregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\basicregister.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\auth\\basicforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\auth\\basicforgot.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\todo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\todo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\invoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\invoice.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\filemanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\filemanager.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\emailread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\emailread.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\emailbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\emailbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\chatbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\chatbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\apps\\calender.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\apps\\calender.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\widgetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\widgetscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\uielementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\uielementscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\tablescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\pagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\pagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\mapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\mapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\iconscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\iconscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|D:\\Maxton_MVC\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\formscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\formscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\ecommercecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\ecommercecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\componentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\componentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\chartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\chartscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\controllers\\appscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:controllers\\appscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|D:\\Maxton_MVC\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\vendor_scripts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\vendor_scripts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|d:\\maxton_mvc\\views\\shared\\topbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{82E6D533-54DE-40C9-B1D5-0E4166960E71}|Maxton_MVC.csproj|solutionrelative:views\\shared\\topbar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "comingsoon.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\comingsoon.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\comingsoon.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\comingsoon.cshtml",
+              "RelativeToolTip": "Views\\Pages\\comingsoon.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:01:07.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Title_Meta.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Title_Meta.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Title_Meta.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Title_Meta.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Title_Meta.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:16:58.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Sidebar.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Sidebar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Sidebar.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Sidebar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Sidebar.cshtml",
+              "ViewState": "AQIAAJ8BAAAAAAAAAAAmwMgBAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:26:35.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Right_Sidebar.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Right_Sidebar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Right_Sidebar.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Right_Sidebar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Right_Sidebar.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADwAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:26:15.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Page_Title.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Page_Title.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Page_Title.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Page_Title.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Page_Title.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:25:56.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Footer.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Footer.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Footer.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Footer.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Footer.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:25:37.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Css.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Css.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Css.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Css.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Css.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:25:12.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Cart.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Cart.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Cart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:24:47.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:08:23.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Auth.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\_Auth.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Auth.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\_Auth.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Auth.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:42:34.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Add.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Add.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Add.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Add.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABEAAABfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:52:56.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "E404.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\E404.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\E404.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\E404.cshtml",
+              "RelativeToolTip": "Views\\Pages\\E404.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAmwC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:01:22.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "E505.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\E505.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\E505.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\E505.cshtml",
+              "RelativeToolTip": "Views\\Pages\\E505.cshtml",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAmwC0AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:01:40.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FAQ.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\FAQ.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\FAQ.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\FAQ.cshtml",
+              "RelativeToolTip": "Views\\Pages\\FAQ.cshtml",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAmwIwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:01:57.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Pricing.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\Pricing.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Pricing.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\Pricing.cshtml",
+              "RelativeToolTip": "Views\\Pages\\Pricing.cshtml",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAmwIkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:02:12.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Profile.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Pages\\Profile.cshtml",
+              "ViewState": "AQIAAMsAAAAAAAAAAAAmwPQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:02:27.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Timeline.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\Timeline.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Timeline.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\Timeline.cshtml",
+              "RelativeToolTip": "Views\\Pages\\Timeline.cshtml",
+              "ViewState": "AQIAAOEAAAAAAAAAAAAmwAoBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:03:42.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Basic.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Tables\\Basic.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tables\\Basic.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Tables\\Basic.cshtml",
+              "RelativeToolTip": "Views\\Tables\\Basic.cshtml",
+              "ViewState": "AQIAAAEBAAAAAAAAAAAmwCQBAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:04:05.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Data.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Tables\\Data.cshtml",
+              "RelativeDocumentMoniker": "Views\\Tables\\Data.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Tables\\Data.cshtml",
+              "RelativeToolTip": "Views\\Tables\\Data.cshtml",
+              "ViewState": "AQIAAKICAAAAAAAAAAAmwPEDAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:25:29.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Cards.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Uielements\\Cards.cshtml",
+              "RelativeDocumentMoniker": "Views\\Uielements\\Cards.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Uielements\\Cards.cshtml",
+              "RelativeToolTip": "Views\\Uielements\\Cards.cshtml",
+              "ViewState": "AQIAABQDAAAAAAAAAAAmwD0DAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:34:32.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Static.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Widgets\\Static.cshtml",
+              "RelativeDocumentMoniker": "Views\\Widgets\\Static.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Widgets\\Static.cshtml",
+              "RelativeToolTip": "Views\\Widgets\\Static.cshtml",
+              "ViewState": "AQIAAG0FAAAAAAAAAAAmwIwFAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:35:09.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Data.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Widgets\\Data.cshtml",
+              "RelativeDocumentMoniker": "Views\\Widgets\\Data.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Widgets\\Data.cshtml",
+              "RelativeToolTip": "Views\\Widgets\\Data.cshtml",
+              "ViewState": "AQIAANEBAAAAAAAAAAAmwPoBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:34:49.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Blank.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Pages\\Blank.cshtml",
+              "RelativeDocumentMoniker": "Views\\Pages\\Blank.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Pages\\Blank.cshtml",
+              "RelativeToolTip": "Views\\Pages\\Blank.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:00:44.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Vector.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Maps\\Vector.cshtml",
+              "RelativeDocumentMoniker": "Views\\Maps\\Vector.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Maps\\Vector.cshtml",
+              "RelativeToolTip": "Views\\Maps\\Vector.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAmwEEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:00:17.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Google.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Maps\\Google.cshtml",
+              "RelativeDocumentMoniker": "Views\\Maps\\Google.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Maps\\Google.cshtml",
+              "RelativeToolTip": "Views\\Maps\\Google.cshtml",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAmwDYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T08:00:03.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Line.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Icons\\Line.cshtml",
+              "RelativeDocumentMoniker": "Views\\Icons\\Line.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Icons\\Line.cshtml",
+              "RelativeToolTip": "Views\\Icons\\Line.cshtml",
+              "ViewState": "AQIAANQTAAAAAAAAAAAmwP0TAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:59:21.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Feather.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Icons\\Feather.cshtml",
+              "RelativeDocumentMoniker": "Views\\Icons\\Feather.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Icons\\Feather.cshtml",
+              "RelativeToolTip": "Views\\Icons\\Feather.cshtml",
+              "ViewState": "AQIAAKAIAAAAAAAAAAAmwMkIAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:58:59.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Box.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Icons\\Box.cshtml",
+              "RelativeDocumentMoniker": "Views\\Icons\\Box.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Icons\\Box.cshtml",
+              "RelativeToolTip": "Views\\Icons\\Box.cshtml",
+              "ViewState": "AQIAAPYWAAAAAAAAAAAmwB8XAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:58:40.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Wizard.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Wizard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Wizard.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Wizard.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Wizard.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:58:07.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Validations.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Validations.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Validations.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Validations.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Validations.cshtml",
+              "ViewState": "AQIAANMAAAAAAAAAAAAmwPwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:57:51.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Upload.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Upload.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Upload.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Upload.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Upload.cshtml",
+              "ViewState": "AQIAABAAAAAAAAAAAAAmwDkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:56:59.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Select2.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Select2.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Select2.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Select2.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Select2.cshtml",
+              "ViewState": "AQIAAN8DAAAAAAAAAAAmwAgEAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:56:38.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Repeater.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Repeater.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Repeater.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Repeater.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Repeater.cshtml",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAmwG0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:56:22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Pickers.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Pickers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Pickers.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Pickers.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Pickers.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAmwFMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:56:06.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Layouts.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Layouts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Layouts.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Layouts.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Layouts.cshtml",
+              "ViewState": "AQIAAB4CAAAAAAAAAAAmwEcCAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:55:50.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Input.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Input.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Input.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Input.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Input.cshtml",
+              "ViewState": "AQIAADMBAAAAAAAAAAAmwFwBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:55:34.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Elements.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Elements.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Elements.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Elements.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Elements.cshtml",
+              "ViewState": "AQIAAPAAAAAAAAAAAAAmwBkBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:55:17.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Checkboxes.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Forms\\Checkboxes.cshtml",
+              "RelativeDocumentMoniker": "Views\\Forms\\Checkboxes.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Forms\\Checkboxes.cshtml",
+              "RelativeToolTip": "Views\\Forms\\Checkboxes.cshtml",
+              "ViewState": "AQIAAK4AAAAAAAAAAAAqwNcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:55:00.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Home\\Index2.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index2.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Home\\Index2.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index2.cshtml",
+              "ViewState": "AQIAAPABAAAAAAAAAAAmwDkDAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:28:37.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Products.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Products.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Products.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Products.cshtml",
+              "ViewState": "AQIAAA4CAAAAAAAAAAAmwDcCAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:54:25.793Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Ordersdetails.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Ordersdetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Ordersdetails.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Ordersdetails.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Ordersdetails.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:54:07.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Orders.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Orders.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Orders.cshtml",
+              "ViewState": "AQIAAM8AAAAAAAAAAAAmwPgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:53:45.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Details.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Details.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Details.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAABZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:53:30.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Customers.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Ecommerce\\Customers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Ecommerce\\Customers.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Ecommerce\\Customers.cshtml",
+              "RelativeToolTip": "Views\\Ecommerce\\Customers.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADYBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:53:11.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Utilities.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Utilities.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Utilities.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Utilities.cshtml",
+              "RelativeToolTip": "Views\\Components\\Utilities.cshtml",
+              "ViewState": "AQIAAAYBAAAAAAAAAAAmwC8BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:52:30.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Typography.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Typography.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Typography.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Typography.cshtml",
+              "RelativeToolTip": "Views\\Components\\Typography.cshtml",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAmwHwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:52:10.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Tabs.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Tabs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Tabs.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Tabs.cshtml",
+              "RelativeToolTip": "Views\\Components\\Tabs.cshtml",
+              "ViewState": "AQIAAH0BAAAAAAAAAAAmwKYBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:51:56.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Spinners.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Spinners.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Spinners.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Spinners.cshtml",
+              "RelativeToolTip": "Views\\Components\\Spinners.cshtml",
+              "ViewState": "AQIAAKIAAAAAAAAAAAAmwMsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:51:40.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Progressbar.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Progressbar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Progressbar.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Progressbar.cshtml",
+              "RelativeToolTip": "Views\\Components\\Progressbar.cshtml",
+              "ViewState": "AQIAAEIAAAAAAAAAAAAmwGsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:51:25.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Popovers.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Popovers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Popovers.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Popovers.cshtml",
+              "RelativeToolTip": "Views\\Components\\Popovers.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAmwD4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:51:08.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Pagination.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Pagination.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Pagination.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Pagination.cshtml",
+              "RelativeToolTip": "Views\\Components\\Pagination.cshtml",
+              "ViewState": "AQIAAIwAAAAAAAAAAAAmwLUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:50:52.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Notifications.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Notifications.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Notifications.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Notifications.cshtml",
+              "RelativeToolTip": "Views\\Components\\Notifications.cshtml",
+              "ViewState": "AQIAAOkAAAAAAAAAAAAmwBIBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:50:24.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Navbars.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Navbars.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Navbars.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Navbars.cshtml",
+              "RelativeToolTip": "Views\\Components\\Navbars.cshtml",
+              "ViewState": "AQIAAO0AAAAAAAAAAAAmwBYBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:50:06.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Modals.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Modals.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Modals.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Modals.cshtml",
+              "RelativeToolTip": "Views\\Components\\Modals.cshtml",
+              "ViewState": "AQIAAGECAAAAAAAAAAAmwIoCAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:49:50.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Media.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Media.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Media.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Media.cshtml",
+              "RelativeToolTip": "Views\\Components\\Media.cshtml",
+              "ViewState": "AQIAAD4AAAAAAAAAAAAmwGcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:48:56.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Carousels.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Carousels.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Carousels.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Carousels.cshtml",
+              "RelativeToolTip": "Views\\Components\\Carousels.cshtml",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAmwK0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:48:39.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Buttons.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Buttons.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Buttons.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Buttons.cshtml",
+              "RelativeToolTip": "Views\\Components\\Buttons.cshtml",
+              "ViewState": "AQIAANgCAAAAAAAAAAAmwAEDAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:48:21.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Badges.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Badges.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Badges.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Badges.cshtml",
+              "RelativeToolTip": "Views\\Components\\Badges.cshtml",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAmwK8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:48:04.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Avtars.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Avtars.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Avtars.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Avtars.cshtml",
+              "RelativeToolTip": "Views\\Components\\Avtars.cshtml",
+              "ViewState": "AQIAAEsAAAAAAAAAAAAmwHQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:47:46.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Alerts.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Alerts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Alerts.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Alerts.cshtml",
+              "RelativeToolTip": "Views\\Components\\Alerts.cshtml",
+              "ViewState": "AQIAAOUAAAAAAAAAAAAmwA4BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:47:29.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Accordions.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Components\\Accordions.cshtml",
+              "RelativeDocumentMoniker": "Views\\Components\\Accordions.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Components\\Accordions.cshtml",
+              "RelativeToolTip": "Views\\Components\\Accordions.cshtml",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAmwFgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:46:32.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Chartjs.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Charts\\Chartjs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Charts\\Chartjs.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Charts\\Chartjs.cshtml",
+              "RelativeToolTip": "Views\\Charts\\Chartjs.cshtml",
+              "ViewState": "AQIAAMcAAAAAAAAAAAAmwPAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:45:51.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Apex.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Charts\\Apex.cshtml",
+              "RelativeDocumentMoniker": "Views\\Charts\\Apex.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Charts\\Apex.cshtml",
+              "RelativeToolTip": "Views\\Charts\\Apex.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAKkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:45:22.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Coverreset.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Coverreset.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Coverreset.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Coverreset.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Coverreset.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:44:59.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "Coverregister.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Coverregister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Coverregister.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Coverregister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Coverregister.cshtml",
+              "ViewState": "AQIAAE0AAAAAAAAAAAAmwHYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:44:43.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Coverlogin.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Coverlogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Coverlogin.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Coverlogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Coverlogin.cshtml",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAmwGwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:44:27.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Coverforgot.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Coverforgot.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Coverforgot.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Coverforgot.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Coverforgot.cshtml",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAmwEYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:43:28.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Boxedreset.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Boxedreset.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Boxedreset.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Boxedreset.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Boxedreset.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAmwEEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:43:12.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Boxedregister.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Boxedregister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Boxedregister.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Boxedregister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Boxedregister.cshtml",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAmwHAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:42:55.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Boxedlogin.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Boxedlogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Boxedlogin.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Boxedlogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Boxedlogin.cshtml",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAmwG0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:42:06.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "Boxedforgot.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Boxedforgot.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Boxedforgot.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Boxedforgot.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Boxedforgot.cshtml",
+              "ViewState": "AQIAABUAAAAAAAAAAAAmwD4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:41:49.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Basicreset.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Basicreset.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Basicreset.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Basicreset.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Basicreset.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAmwEEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:41:29.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Basicregister.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Basicregister.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Basicregister.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Basicregister.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Basicregister.cshtml",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAmwHAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:41:12.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Basiclogin.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Basiclogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Basiclogin.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Basiclogin.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Basiclogin.cshtml",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAmwGYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:40:55.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Basicforgot.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Auth\\Basicforgot.cshtml",
+              "RelativeDocumentMoniker": "Views\\Auth\\Basicforgot.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Auth\\Basicforgot.cshtml",
+              "RelativeToolTip": "Views\\Auth\\Basicforgot.cshtml",
+              "ViewState": "AQIAABgAAAAAAAAAAAAmwC4AAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T07:40:19.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Todo.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Todo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Todo.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Todo.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Todo.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:50:11.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Filemanager.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Filemanager.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Filemanager.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Filemanager.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Filemanager.cshtml",
+              "ViewState": "AQIAAGUBAAAAAAAAAAAmwI4BAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:46:57.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Emailread.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Emailread.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Emailread.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Emailread.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Emailread.cshtml",
+              "ViewState": "AQIAAHEAAAAAAAAAAAAmwNkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:46:35.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Invoice.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Invoice.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Invoice.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Invoice.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Invoice.cshtml",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAmwJEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:49:55.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Emailbox.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Emailbox.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Emailbox.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Emailbox.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Emailbox.cshtml",
+              "ViewState": "AQIAACICAAAAAAAAAAAmwEsCAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:46:03.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Chatbox.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Chatbox.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Chatbox.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Chatbox.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Chatbox.cshtml",
+              "ViewState": "AQIAAFQBAAAAAAAAAAAmwH0BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:45:43.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Calender.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Apps\\Calender.cshtml",
+              "RelativeDocumentMoniker": "Views\\Apps\\Calender.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Apps\\Calender.cshtml",
+              "RelativeToolTip": "Views\\Apps\\Calender.cshtml",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAmwFgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:45:17.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "WidgetsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\WidgetsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\WidgetsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\WidgetsController.cs",
+              "RelativeToolTip": "Controllers\\WidgetsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:41:58.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "UielementsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\UielementsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UielementsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\UielementsController.cs",
+              "RelativeToolTip": "Controllers\\UielementsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:41:31.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "TablesController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\TablesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TablesController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\TablesController.cs",
+              "RelativeToolTip": "Controllers\\TablesController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:40:44.916Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "PagesController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\PagesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PagesController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\PagesController.cs",
+              "RelativeToolTip": "Controllers\\PagesController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAywCgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:37:38.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "MapsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\MapsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MapsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\MapsController.cs",
+              "RelativeToolTip": "Controllers\\MapsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:37:12.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "IconsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\IconsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\IconsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\IconsController.cs",
+              "RelativeToolTip": "Controllers\\IconsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:36:32.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "FormsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\FormsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FormsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\FormsController.cs",
+              "RelativeToolTip": "Controllers\\FormsController.cs",
+              "ViewState": "AQIAABoAAAAAAAAAAAAIwC8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:35:38.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "EcommerceController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\EcommerceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EcommerceController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\EcommerceController.cs",
+              "RelativeToolTip": "Controllers\\EcommerceController.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAA5wCQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:35:06.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "ComponentsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\ComponentsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ComponentsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\ComponentsController.cs",
+              "RelativeToolTip": "Controllers\\ComponentsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEwAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:31:58.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "ChartsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\ChartsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ChartsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\ChartsController.cs",
+              "RelativeToolTip": "Controllers\\ChartsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:31:25.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADsAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:30:40.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "AppsController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\AppsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppsController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\AppsController.cs",
+              "RelativeToolTip": "Controllers\\AppsController.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAA7wCEAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:29:39.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Maxton_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-09T06:02:52.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Topbar.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Topbar.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Topbar.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Topbar.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Topbar.cshtml",
+              "ViewState": "AQIAAFoCAAAAAAAAAAAmwIMCAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:26:50.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Vendor_Scripts.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Shared\\Vendor_Scripts.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Vendor_Scripts.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Shared\\Vendor_Scripts.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Vendor_Scripts.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:27:05.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Maxton_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Maxton_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-07-09T06:03:52.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

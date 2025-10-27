@@ -1,0 +1,58 @@
+{
+  "entrypoints": {
+    "blue-theme": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/blue-theme.js"
+      ],
+      "css": [
+        "/assets/sass/blue-theme.min.css"
+      ]
+    },
+    "main": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/main.js"
+      ],
+      "css": [
+        "/assets/sass/main.min.css"
+      ]
+    },
+    "bordered-theme": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/bordered-theme.js"
+      ],
+      "css": [
+        "/assets/sass/bordered-theme.min.css"
+      ]
+    },
+    "dark-theme": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/dark-theme.js"
+      ],
+      "css": [
+        "/assets/sass/dark-theme.min.css"
+      ]
+    },
+    "responsive": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/responsive.js"
+      ],
+      "css": [
+        "/assets/sass/responsive.min.css"
+      ]
+    },
+    "semi-dark": {
+      "js": [
+        "/assets/runtime.js",
+        "/assets/semi-dark.js"
+      ],
+      "css": [
+        "/assets/sass/semi-dark.min.css"
+      ]
+    }
+  }
+}

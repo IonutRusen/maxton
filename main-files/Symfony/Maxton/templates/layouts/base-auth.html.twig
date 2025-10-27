@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-bs-theme="blue-theme">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Maxton | Bootstrap 5 Admin Dashboard Template</title>
+		<!--favicon-->
+		<link
+		rel="icon" href="assets/images/favicon-32x32.png" type="image/png">
+
+		<!-- App favicon -->
+		<link rel="shortcut icon" href="assets/images/favicon.ico"> {% block stylesheets %}{% endblock %}
+		{% include 'layouts/_head-css.html.twig' %}
+	</head>
+
+	<body>
+
+
+		{% block content %}{% endblock %}
+		 <script src="assets/js/jquery.min.js"></script>
+		 <script>
+		        $(document).ready(function () {
+		            $("#show_hide_password a").on('click', function (event) {
+		                event.preventDefault();
+		                if ($('#show_hide_password input').attr("type") == "text") {
+		                    $('#show_hide_password input').attr('type', 'password');
+		                    $('#show_hide_password i').addClass("bi-eye-slash-fill");
+		                    $('#show_hide_password i').removeClass("bi-eye-fill");
+		                } else if ($('#show_hide_password input').attr("type") == "password") {
+		                    $('#show_hide_password input').attr('type', 'text');
+		                    $('#show_hide_password i').removeClass("bi-eye-slash-fill");
+		                    $('#show_hide_password i').addClass("bi-eye-fill");
+		                }
+		            });
+		        });
+		    </script>
+		{% block javascripts %}{% endblock %}
+
+	</body>
+</html>

@@ -1,0 +1,22 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].oneOf[1].use[1]!./node_modules/resolve-url-loader/index.js??ruleSet[1].rules[4].oneOf[1].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].oneOf[1].use[3]!./assets/sass/bordered-theme.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************/
+[data-bs-theme=bodered-theme] body {
+  background-color: white;
+}
+
+[data-bs-theme=bodered-theme] body .top-header .navbar {
+  border-bottom: 1px solid #dee2e6;
+  box-shadow: none;
+}
+
+[data-bs-theme=bodered-theme] body .sidebar-wrapper {
+  border-right: 1px solid #dee2e6;
+  box-shadow: none;
+}
+
+[data-bs-theme=bodered-theme] body .card {
+  box-shadow: none;
+  border: 1px solid #dee2e6;
+}
+
